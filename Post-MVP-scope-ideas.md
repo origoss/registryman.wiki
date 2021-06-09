@@ -9,6 +9,6 @@
 - [ ] Integration with Kubermatic
 - [ ] Declarative backup/restore of repositories
 - [ ] Observability improvements
-  - [ ] Prometheus exporter
+  - [ ] Prometheus exporter endpoint
   - [ ] Grafana dashboards
   - [ ] Prometheus alert definitions
