@@ -19,4 +19,4 @@
   - [ ] Prometheus exporter endpoint
   - [ ] Grafana dashboards
   - [ ] Prometheus alert definitions
-  - [ ] Tracing improvements
+  - [ ] Tracing improvements (OpenTelemetry support)
