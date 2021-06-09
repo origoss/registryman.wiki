@@ -19,3 +19,4 @@
   - [ ] Prometheus exporter endpoint
   - [ ] Grafana dashboards
   - [ ] Prometheus alert definitions
+  - [ ] Tracing improvements
