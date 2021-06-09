@@ -8,6 +8,7 @@
 - [ ] Deployment of the Kubernetes operator into Allianz infrastructure
 - [ ] Add support for more registry types (JFrog)
 - [ ] Improved CI and automated test environment
+- [ ] Increase test coverage
 - [ ] Full lifecycle management for Harbor registries
   - [ ] Deployment and tear-down of Harbor deployments in Kubernetes
   - [ ] Upgrade/rollback of Harbor deployments in Kubernetes
