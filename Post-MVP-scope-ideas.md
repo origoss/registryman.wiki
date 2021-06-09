@@ -1,4 +1,8 @@
-**TODO: ** Add time estimates
+**TODO**: 
+- Add time estimates
+- Turn them into issues into globalregistry
+- Add the missing post MVP items from scope document
+
 
 - [ ] Turning the CLI tool into a Kubernetes operator
 - [ ] Deployment of the Kubernetes operator into Allianz infrastructure
