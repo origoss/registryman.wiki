@@ -1,3 +1,5 @@
+**TODO: ** Add time estimates
+
 - [ ] Turning the CLI tool into a Kubernetes operator
 - [ ] Deployment of the Kubernetes operator into Allianz infrastructure
 - [ ] Add support for more registry types (JFrog)
